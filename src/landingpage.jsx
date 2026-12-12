@@ -256,7 +256,7 @@ const LandingPage = () => {
 
             <h1 className={`text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight ${brandColors.text} mb-6 max-w-5xl leading-tight`}>
               Buy &amp; sell fashion safely. <br className="hidden md:block" />
-              <span className="text-slate-500">Without the stress.</span>
+              <span className="text-slate-500">Without the worry.</span>
             </h1>
 
             <p className="text-lg md:text-xl text-slate-600 max-w-2xl mb-4 leading-relaxed px-4">
