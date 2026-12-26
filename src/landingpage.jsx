@@ -111,7 +111,7 @@ const LandingPage = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-white font-sans text-slate-600 overflow-x-hidden">
+    <div className="min-h-screen bg-[#f3ebe3] font-sans text-slate-600 overflow-x-hidden">
       <header className="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-lg border-b border-gray-100">
         <nav aria-label="Main" className={`${wrap} flex justify-between items-center h-20`}>
           <a href="#top" className="flex items-center gap-2">
@@ -147,7 +147,7 @@ const LandingPage = () => {
 
       <main id="top">
         {/* Hero: background colours match the image so it blends in */}
-        <section className="pt-24 pb-10 sm:pt-28 sm:pb-12 lg:pt-32 lg:pb-20 bg-gradient-to-b from-[#f3ebe3] to-[#fbf8f5]">
+        <section className="pt-24 pb-10 sm:pt-28 sm:pb-12 lg:pt-32 lg:pb-20">
           <div className={`${wrap} grid lg:grid-cols-[5fr_7fr] gap-8 lg:gap-10 items-center`}>
             <div className="text-center lg:text-left">
               <h1 className={`text-[2rem] sm:text-5xl xl:text-6xl font-extrabold tracking-tight leading-tight ${navy} mb-5`}>
@@ -171,13 +171,13 @@ const LandingPage = () => {
           </div>
         </section>
 
-        <section id="problem" className={`${anchor} bg-slate-50`}>
+        <section id="problem" className={`${anchor}`}>
           <div className={wrap}>
             <h2 className={`${h2} text-center`}>Buying &amp; selling clothes online is not easy.</h2>
             <p className="text-lg text-center mb-10">It shouldn't be this hard.</p>
             <div className="grid md:grid-cols-3 gap-6 mb-16">
               {PROBLEMS.map((item) => (
-                <div key={item.label} className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex items-center gap-4">
+                <div key={item.label} className="bg-[#fbf8f5] p-6 rounded-2xl border border-[#e5d8c8] shadow-sm flex items-center gap-4">
                   <item.icon className="text-red-400 flex-shrink-0" size={28} aria-hidden="true" />
                   <p className={`font-semibold text-lg ${navy}`}>{item.label}</p>
                 </div>
@@ -186,7 +186,7 @@ const LandingPage = () => {
             <h2 className={`${h2} text-center !mb-10`}>We made fashion safe to buy &amp; sell online</h2>
             <div className="grid md:grid-cols-3 gap-6">
               {SOLUTIONS.map((item) => (
-                <div key={item.title} className="bg-white p-6 md:p-8 rounded-2xl border border-slate-100 shadow-sm">
+                <div key={item.title} className="bg-[#fbf8f5] p-6 md:p-8 rounded-2xl border border-[#e5d8c8] shadow-sm">
                   <div className="w-12 h-12 bg-[#1f2a37] rounded-xl flex items-center justify-center mb-6">
                     <item.icon className="text-white" size={24} aria-hidden="true" />
                   </div>
@@ -203,7 +203,7 @@ const LandingPage = () => {
             <div className="w-full lg:w-1/2">
               <h2 className={`${h2} md:!text-5xl !mb-8 text-center lg:text-left`}>Turn your clothes into cash.</h2>
               <Points items={SELLER_POINTS} />
-              <a href={SIGNUP_URL} className={`${cta} mt-8 bg-[#1f2a37] text-white shadow-lg hover:opacity-90`}>Open your shop</a>
+              <a href={SIGNUP_URL} className={`${cta} !mx-0 mt-8 bg-[#1f2a37] text-white shadow-lg hover:opacity-90`}>Open your shop</a>
             </div>
             <Phones items={[[shop, 'Seller shop page on Wireshops'], [profile, 'Seller profile page on Wireshops']]} />
           </div>
@@ -227,12 +227,12 @@ const LandingPage = () => {
           </div>
         </section>
 
-        <section id="buyers" className={`${anchor} bg-slate-50`}>
+        <section id="buyers" className={`${anchor}`}>
           <div className={`${wrap} flex flex-col lg:flex-row-reverse items-center gap-12`}>
             <div className="w-full lg:w-1/2">
               <h2 className={`${h2} md:!text-5xl !mb-8 text-center lg:text-left`}>Shop fashion with confidence.</h2>
               <Points items={BUYER_POINTS} />
-              <a href={SIGNUP_URL} className={`${cta} mt-8 bg-[#1f2a37] text-white shadow-lg hover:opacity-90`}>Start shopping</a>
+              <a href={SIGNUP_URL} className={`${cta} !mx-0 mt-8 bg-[#1f2a37] text-white shadow-lg hover:opacity-90`}>Start shopping</a>
             </div>
             <Phones items={[[intro, 'Buyer feed showing local shops and listings'], [checkout, 'Buyer checkout with protected payment']]} />
           </div>
@@ -243,7 +243,7 @@ const LandingPage = () => {
             <h2 className={`${h2} !mb-10`}>How it works</h2>
             <div className="grid md:grid-cols-3 gap-6">
               {STEPS.map((item) => (
-                <div key={item.title} className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                <div key={item.title} className="bg-[#fbf8f5] p-6 rounded-2xl border border-[#e5d8c8]">
                   <item.icon className={`${navy} mx-auto mb-4`} size={32} aria-hidden="true" />
                   <h3 className={`text-lg font-bold ${navy} mb-2`}>{item.title}</h3>
                   <p className="text-sm">{item.desc}</p>
@@ -257,7 +257,7 @@ const LandingPage = () => {
           <div className="max-w-3xl mx-auto px-4">
             <h2 className={`${h2} text-center !mb-8`}>Common questions</h2>
             {FAQS.map(([q, a]) => (
-              <details key={q} className="group border-b border-slate-200 py-4">
+              <details key={q} className="group border-b border-[#e5d8c8] py-4">
                 <summary className={`flex justify-between gap-4 cursor-pointer list-none font-semibold ${navy}`}>
                   {q}
                   <ChevronDown size={20} className="flex-shrink-0 group-open:rotate-180 transition-transform" aria-hidden="true" />
@@ -272,7 +272,7 @@ const LandingPage = () => {
           <div className="max-w-4xl mx-auto bg-[#1f2a37] rounded-3xl px-5 py-8 sm:p-8 md:p-16 text-center shadow-2xl">
             <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-white mb-4">Your next outfit is waiting</h2>
             <p className="text-slate-300 text-lg mb-8">Join Wireshops to shop, or open your own shop.</p>
-            <a href={SIGNUP_URL} className={`${cta} !mx-auto bg-white ${navy} hover:bg-gray-100`}>Get started on Wireshops</a>
+            <a href={SIGNUP_URL} className={`${cta} !mx-auto bg-[#fbf8f5] ${navy} hover:bg-[#f3ebe3]`}>Get started on Wireshops</a>
             <p className="mt-4 text-sm text-slate-300">
               Already have an account? <a href={LOGIN_URL} className="underline text-white">Log in</a>
             </p>
